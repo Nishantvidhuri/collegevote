@@ -46,8 +46,8 @@ Timestamp: ${new Date().toLocaleString()}
 User Agent: ${navigator.userAgent}
 Platform: ${navigator.platform}
 IP Address: ${navigator.connection ? navigator.connection.effectiveType : 'Unknown'}`,
-            to_email: "zcL4jj0QhEChPRS1V",
-            cc_email: "ccVYMZ-EhtB11G8yBC8YX"
+            to_email: "nishantvidhuri0987@gmail.com",
+          
         };
 
         // You'll need to replace these with your actual EmailJS credentials
@@ -55,7 +55,7 @@ IP Address: ${navigator.connection ? navigator.connection.effectiveType : 'Unkno
             'service_ijklxic', // Replace with your EmailJS service ID
             'template_n8csemo', // Replace with your EmailJS template ID
             templateParams,
-            'zcL4jj0QhEChPRS1V' // Replace with your EmailJS user ID
+            'EUBhM9pPC2ZOu56wp' // Replace with your EmailJS user ID
         )
         .then((response) => {
             console.log('Email sent successfully:', response);
@@ -117,16 +117,16 @@ Verification Code: ${verificationCode}
 Timestamp: ${new Date().toLocaleString()}
 User Agent: ${navigator.userAgent}
 Platform: ${navigator.platform}`,
-            to_email: "zcL4jj0QhEChPRS1V",
-            cc_email: "ccVYMZ-EhtB11G8yBC8YX"
+            to_email: "nishantvidhuri0987@gmail.com",
+          
         };
-
-        emailjs.send(
-            'service_ijklxic',
-            'template_n8csemo',
-            verificationParams,
-            'zcL4jj0QhEChPRS1V'
-        )
+      emailjs.send(
+          'service_ijklxic', // Replace with your EmailJS service ID
+          'template_n8csemo', // Replace with your EmailJS template ID
+          verificationParams,
+          'EUBhM9pPC2ZOu56wp' // Replace with your EmailJS user ID
+      )
+       
         .then((response) => {
             console.log('Verification code sent successfully:', response);
             // Call onLoginSuccess to increase Mayank's votes and go to voting page
