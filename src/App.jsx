@@ -12,7 +12,7 @@ const OPTIONS = [
     name: "Mayank",
     subtitle: "The Energy Master",
     emoji: "⚡",
-    img: "https://dev-surefy.s3.ap-south-1.amazonaws.com/upload/7613bb8e-a601-4e06-ba53-35f0ca6e19c3_1755236465021.jpg",
+    img: "/mayank-new.webp",
     votes: 100,
   },
   {
